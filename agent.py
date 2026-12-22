@@ -19,11 +19,11 @@ STATE_DIR.mkdir(exist_ok=True)
 REPORT_DIR.mkdir(exist_ok=True)
 
 QUERIES = [
-    '"hiring" "Excel" "data cleanup" small business freelance project',
-    '"accounts receivable" spreadsheet cleanup contractor freelance job',
-    '"HVAC" "job costing" spreadsheet consultant project',
-    '"QuickBooks" cleanup reconciliation small business freelance project',
-    '"PDF to Excel" data extraction business freelance project',
+    'site:upwork.com/freelance-jobs/ Excel data cleanup small business fixed price',
+    'site:upwork.com/freelance-jobs/ accounts receivable spreadsheet reconciliation',
+    'site:upwork.com/freelance-jobs/ HVAC contractor job costing spreadsheet',
+    'site:upwork.com/freelance-jobs/ QuickBooks cleanup bookkeeping reconciliation',
+    'site:upwork.com/freelance-jobs/ PDF to Excel data extraction business',
 ]
 
 class ResultParser(HTMLParser):
