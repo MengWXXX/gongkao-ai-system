@@ -1,0 +1,50 @@
+{
+  "cycle": 3,
+  "started_at": "2026-12-22T20:21:29+00:00",
+  "query": "site:upwork.com/freelance-jobs/ QuickBooks cleanup bookkeeping reconciliation",
+  "search_results": [
+    {
+      "title": "QuickBooks®: Official Site | Smart Tools. Better Business.",
+      "url": "https://quickbooks.intuit.com/",
+      "snippet": "QuickBooks connects to your bank and apps to automate bookkeeping, invoicing, bill pay, payroll, and financial reporting. Built-in Intuit Intelligence and AI-powered tools give you real-time visibility and smarter insights into cash flow and performance as you grow."
+    },
+    {
+      "title": "QuickBooks Online Login: Sign in to Access Your QuickBooks Account",
+      "url": "https://quickbooks.intuit.com/login/",
+      "snippet": "QuickBooks makes online accounting easy. Log in to your QuickBooks Online account to keep track of the money you spend and to see how much money you're making."
+    },
+    {
+      "title": "Intuit Accounts - Sign In",
+      "url": "https://accounts.quickbooks.com/index.html",
+      "snippet": "Intuit, QuickBooks, QB, TurboTax, ProConnect, Credit Karma, and Mailchimp are registered trademarks of Intuit Inc. Terms and conditions, features, support, pricing, and service options subject to change without notice."
+    },
+    {
+      "title": "Intuit App - QuickBooks",
+      "url": "https://downloads.quickbooks.com/app/qbdt/products",
+      "snippet": "Compiling and pre-filling your Intuit info..."
+    },
+    {
+      "title": "QuickBooks Online",
+      "url": "https://qbdtipd.qbinproduct.intuit.com/online/qbo-simple-start/",
+      "snippet": "QuickBooks Online takes care of updates automatically, ensuring you always have the latest version. Count on updates that include the latest security capabilities, and have peace of mind knowing your data is protected. Once your data is online, hop on a free guided setup call with a live expert."
+    },
+    {
+      "title": "Intuit - Your QuickBooks Account",
+      "url": "https://camps.intuit.com/",
+      "snippet": "Enter email used to purchase QuickBooks or the email where you received the invite."
+    },
+    {
+      "title": "Sign in to Access Your Intuit Products Account | Intuit",
+      "url": "https://www.intuit.com/sign-in/",
+      "snippet": "Log in or sign up to access and use Intuit products including TurboTax, Credit Karma, QuickBooks, Mailchimp, and professional accounting software."
+    },
+    {
+      "title": "Intuit Accounts - Sign In",
+      "url": "https://link.intuit.com/login/",
+      "snippet": "Link connects your tax data and docs to your accountant, simplifying tax time."
+    }
+  ],
+  "decision": null,
+  "model_error": "DEEPSEEK_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
