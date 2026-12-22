@@ -65,6 +65,28 @@ def save_json(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 def search_web(query):
+    # Prefer Bing's public RSS endpoint; fall back to DuckDuckGo HTML.
+    rss_url = "https://www.bing.com/search?" + urllib.parse.urlencode({"q": query, "format": "rss"})
+    req = urllib.request.Request(rss_url, headers={"User-Agent": "Mozilla/5.0 (compatible; OpportunityScout/1.0)"})
+    errors = []
+    try:
+        import xml.etree.ElementTree as ET
+        with urllib.request.urlopen(req, timeout=20) as response:
+            raw = response.read()
+        root = ET.fromstring(raw)
+        items = []
+        for item in root.findall(".//item")[:8]:
+            items.append({
+                "title": (item.findtext("title") or "").strip(),
+                "url": (item.findtext("link") or "").strip(),
+                "snippet": (item.findtext("description") or "").strip(),
+            })
+        if items:
+            return items
+        errors.append("Bing RSS returned no items")
+    except Exception as exc:
+        errors.append("Bing RSS: " + str(exc))
+
     url = "https://html.duckduckgo.com/html/?" + urllib.parse.urlencode({"q": query})
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; OpportunityScout/1.0)"})
     try:
@@ -72,9 +94,12 @@ def search_web(query):
             html = response.read().decode("utf-8", errors="replace")
         parser = ResultParser()
         parser.feed(html)
-        return parser.items[:8]
+        if parser.items:
+            return parser.items[:8]
+        errors.append("DuckDuckGo returned no items")
     except Exception as exc:
-        return [{"error": str(exc), "query": query}]
+        errors.append("DuckDuckGo: " + str(exc))
+    return [{"error": "; ".join(errors), "query": query}]
 
 def call_model(prompt):
     api_key = os.getenv("DEEPSEEK_API_KEY", "").strip()
