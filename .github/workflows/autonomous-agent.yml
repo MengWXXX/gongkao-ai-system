@@ -1,0 +1,42 @@
+name: Autonomous opportunity scout
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autonomous-agent
+  cancel-in-progress: false
+
+jobs:
+  run-agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check out experiment state
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run one autonomous cycle
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_BASE_URL: ${{ vars.DEEPSEEK_BASE_URL }}
+          DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL }}
+        run: python agent.py
+      - name: Persist state and cycle report
+        run: |
+          git config user.name "autonomous-opportunity-agent"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/ reports/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: record autonomous agent cycle"
+            git push origin HEAD:main
+          fi
