@@ -1,0 +1,9 @@
+{
+  "cycle": 1,
+  "started_at": "2026-12-22T20:19:55+00:00",
+  "query": "\"accounts receivable\" spreadsheet cleanup contractor freelance job",
+  "search_results": [],
+  "decision": null,
+  "model_error": "DEEPSEEK_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
