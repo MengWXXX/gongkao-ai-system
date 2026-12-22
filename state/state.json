@@ -1,0 +1,14 @@
+{
+  "cycle": 0,
+  "created_at": "2026-12-23T00:00:00+00:00",
+  "last_query_index": -1,
+  "history": [],
+  "rules": [
+    "Never count estimates, leads, or proposals as revenue.",
+    "Revenue counts only after confirmed payment receipt.",
+    "No paid API credits, ads, subscriptions, or purchases without explicit approval.",
+    "No bulk spam, impersonation, deception, or unauthorized account actions.",
+    "Never claim a customer was contacted unless an actual authorized send is recorded.",
+    "Stop and report if credentials or permissions are missing; do not fabricate progress."
+  ]
+}
