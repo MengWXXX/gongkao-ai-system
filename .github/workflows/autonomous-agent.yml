@@ -1,6 +1,11 @@
 name: Autonomous opportunity scout
 
 on:
+  push:
+    paths:
+      - "agent.py"
+      - "README.md"
+      - ".github/workflows/autonomous-agent.yml"
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
