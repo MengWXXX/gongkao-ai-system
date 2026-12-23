@@ -1,0 +1,22 @@
+{
+  "cycle": 7,
+  "started_at": "2026-12-23T09:52:16+00:00",
+  "finished_at": "2026-12-23T09:52:17+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "51302486054",
+    "run_attempt": "1",
+    "commit_sha": "589b68132c3bfe19b39c1fd1b6faa218edcc083a"
+  },
+  "query": "site:upwork.com/freelance-jobs/ HVAC contractor job costing spreadsheet",
+  "search_results": [
+    {
+      "title": "One moment, please... - This Old House",
+      "url": "https://thisoldhouse.com/near-me/delaware/dover/",
+      "snippet": "One moment, please..."
+    }
+  ],
+  "decision": null,
+  "model_error": "DEEPSEEK_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
