@@ -64,41 +64,51 @@ def load_json(path, default):
 def save_json(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-def search_web(query):
-    # Prefer Bing's public RSS endpoint; fall back to DuckDuckGo HTML.
-    rss_url = "https://www.bing.com/search?" + urllib.parse.urlencode({"q": query, "format": "rss"})
-    req = urllib.request.Request(rss_url, headers={"User-Agent": "Mozilla/5.0 (compatible; OpportunityScout/1.0)"})
+def fetch_with_retry(request, attempts=3, timeout=15):
     errors = []
-    try:
-        import xml.etree.ElementTree as ET
-        with urllib.request.urlopen(req, timeout=20) as response:
-            raw = response.read()
-        root = ET.fromstring(raw)
-        items = []
-        for item in root.findall(".//item")[:8]:
-            items.append({
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                return response.read(), None
+        except Exception as exc:
+            errors.append(str(exc))
+            if attempt + 1 < attempts:
+                time.sleep(1 + attempt * 2)
+    return None, " | ".join(errors)
+
+def search_web(query):
+    # Prefer Bing RSS; retry transient failures, then fall back to DuckDuckGo.
+    rss_url = "https://www.bing.com/search?" + urllib.parse.urlencode({"q": query, "format": "rss"})
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; OpportunityScout/1.0)"}
+    errors = []
+    import xml.etree.ElementTree as ET
+    raw, err = fetch_with_retry(urllib.request.Request(rss_url, headers=headers))
+    if raw:
+        try:
+            root = ET.fromstring(raw)
+            items = [{
                 "title": (item.findtext("title") or "").strip(),
                 "url": (item.findtext("link") or "").strip(),
                 "snippet": (item.findtext("description") or "").strip(),
-            })
-        if items:
-            return items
-        errors.append("Bing RSS returned no items")
-    except Exception as exc:
-        errors.append("Bing RSS: " + str(exc))
+            } for item in root.findall(".//item")[:8]]
+            if items:
+                return items
+            errors.append("Bing RSS returned no items")
+        except Exception as exc:
+            errors.append("Bing RSS parse: " + str(exc))
+    else:
+        errors.append("Bing RSS: " + str(err))
 
     url = "https://html.duckduckgo.com/html/?" + urllib.parse.urlencode({"q": query})
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; OpportunityScout/1.0)"})
-    try:
-        with urllib.request.urlopen(req, timeout=20) as response:
-            html = response.read().decode("utf-8", errors="replace")
+    raw, err = fetch_with_retry(urllib.request.Request(url, headers=headers))
+    if raw:
         parser = ResultParser()
-        parser.feed(html)
+        parser.feed(raw.decode("utf-8", errors="replace"))
         if parser.items:
             return parser.items[:8]
         errors.append("DuckDuckGo returned no items")
-    except Exception as exc:
-        errors.append("DuckDuckGo: " + str(exc))
+    else:
+        errors.append("DuckDuckGo: " + str(err))
     return [{"error": "; ".join(errors), "query": query}]
 
 def call_model(prompt):
@@ -142,6 +152,12 @@ def call_model(prompt):
 
 def main():
     started = now()
+    run_meta = {
+        "event": os.getenv("GITHUB_EVENT_NAME", "unknown"),
+        "run_id": os.getenv("GITHUB_RUN_ID", ""),
+        "run_attempt": os.getenv("GITHUB_RUN_ATTEMPT", ""),
+        "commit_sha": os.getenv("GITHUB_SHA", ""),
+    }
     state = load_json(STATE_FILE, {
         "cycle": 0,
         "created_at": started,
@@ -188,6 +204,8 @@ def main():
     record = {
         "cycle": cycle,
         "started_at": started,
+        "finished_at": now(),
+        "run": run_meta,
         "query": query,
         "search_results": results,
         "decision": decision,
@@ -205,7 +223,15 @@ def main():
         "summary": (decision or {}).get("opportunity", error or "No decision"),
     })
     state["history"] = state["history"][-100:]
-    state["last_run_at"] = started
+    state["last_run_at"] = record["finished_at"]
+    state["heartbeat"] = {
+        "cycle": cycle,
+        "started_at": started,
+        "finished_at": record["finished_at"],
+        "event": run_meta["event"],
+        "run_id": run_meta["run_id"],
+        "status": record["status"],
+    }
     save_json(STATE_FILE, state)
     save_json(LEDGER_FILE, ledger)
 
@@ -213,6 +239,9 @@ def main():
     save_json(report_path, record)
     print(json.dumps({
         "cycle": cycle,
+        "run": run_meta,
+        "started_at": started,
+        "finished_at": record["finished_at"],
         "status": record["status"],
         "query": query,
         "model_error": error,
