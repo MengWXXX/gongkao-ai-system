@@ -1,7 +1,7 @@
 {
-  "cycle": 7,
+  "cycle": 8,
   "created_at": "2026-12-23T00:00:00+00:00",
-  "last_query_index": 2,
+  "last_query_index": 3,
   "history": [
     {
       "cycle": 1,
@@ -51,6 +51,13 @@
       "query": "site:upwork.com/freelance-jobs/ HVAC contractor job costing spreadsheet",
       "status": "research_only_model_unavailable",
       "summary": "DEEPSEEK_API_KEY is not configured"
+    },
+    {
+      "cycle": 8,
+      "at": "2026-12-23T13:27:03+00:00",
+      "query": "site:upwork.com/freelance-jobs/ QuickBooks cleanup bookkeeping reconciliation",
+      "status": "research_only_model_unavailable",
+      "summary": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured"
     }
   ],
   "rules": [
@@ -61,13 +68,13 @@
     "Never claim a customer was contacted unless an actual authorized send is recorded.",
     "Stop and report if credentials or permissions are missing; do not fabricate progress."
   ],
-  "last_run_at": "2026-12-23T09:52:17+00:00",
+  "last_run_at": "2026-12-23T13:27:04+00:00",
   "heartbeat": {
-    "cycle": 7,
-    "started_at": "2026-12-23T09:52:16+00:00",
-    "finished_at": "2026-12-23T09:52:17+00:00",
-    "event": "schedule",
-    "run_id": "51302486054",
+    "cycle": 8,
+    "started_at": "2026-12-23T13:27:03+00:00",
+    "finished_at": "2026-12-23T13:27:04+00:00",
+    "event": "push",
+    "run_id": "51343626836",
     "status": "research_only_model_unavailable"
   }
 }
