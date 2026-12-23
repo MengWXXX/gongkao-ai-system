@@ -1,0 +1,53 @@
+{
+  "cycle": 12,
+  "started_at": "2026-12-23T16:54:56+00:00",
+  "finished_at": "2026-12-23T16:54:56+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "51387505327",
+    "run_attempt": "1",
+    "commit_sha": "88f8b64b6019bdd5446ee20112b792a208f3a890"
+  },
+  "query": "site:upwork.com/freelance-jobs/ HVAC contractor job costing spreadsheet",
+  "search_results": [
+    {
+      "title": "How often HVAC companies answer the phone: 37% | Lobby",
+      "url": "https://lobbyvoices.com/missed-call-statistics/hvac",
+      "snippet": "We called 1,317 HVAC companies once each. A person answered 37% of calls, against 33% across all trades. See the best time to call."
+    },
+    {
+      "title": "How often tree services answer the phone: 27% | Lobby",
+      "url": "https://lobbyvoices.com/missed-call-statistics/tree-service",
+      "snippet": "We called 986 tree services once each. A person answered 27% of calls, against 33% across all trades. See the best time to call."
+    },
+    {
+      "title": "How often plumbers answer the phone: 32% | Lobby",
+      "url": "https://lobbyvoices.com/missed-call-statistics/plumbing",
+      "snippet": "We called 1,773 plumbers once each. A person answered 32% of calls, against 33% across all trades. See the best time to call."
+    },
+    {
+      "title": "How often garage door companies answer the phone: 31% | Lobby",
+      "url": "https://lobbyvoices.com/missed-call-statistics/garage-door",
+      "snippet": "We called 398 garage door companies once each. A person answered 31% of calls, against 33% across all trades. See the best time to call."
+    },
+    {
+      "title": "How often locksmiths answer the phone: 40% | Lobby",
+      "url": "https://lobbyvoices.com/missed-call-statistics/locksmith",
+      "snippet": "We called 229 locksmiths once each. A person answered 40% of calls, against 33% across all trades. See the best time to call."
+    },
+    {
+      "title": "How often handyman services answer the phone: 21% | Lobby",
+      "url": "https://lobbyvoices.com/missed-call-statistics/handyman",
+      "snippet": "We called 511 handyman services once each. A person answered 21% of calls, against 33% across all trades. See the best time to call."
+    },
+    {
+      "title": "How often electricians answer the phone: 29% | Lobby",
+      "url": "https://lobbyvoices.com/missed-call-statistics/electrical",
+      "snippet": "We called 1,025 electricians once each. A person answered 29% of calls, against 33% across all trades. See the best time to call."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
