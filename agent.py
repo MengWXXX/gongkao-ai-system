@@ -142,7 +142,7 @@ def _call_gemini(prompt):
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
         return None, "GEMINI_API_KEY is not configured"
-    model = (os.getenv("GEMINI_MODEL", "").strip() or "gemini-2.5-flash")
+    model = (os.getenv("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite")
     url = (
         "https://generativelanguage.googleapis.com/v1beta/models/"
         + urllib.parse.quote(model, safe="")
@@ -176,7 +176,7 @@ def _call_groq(prompt):
     api_key = os.getenv("GROQ_API_KEY", "").strip()
     if not api_key:
         return None, "GROQ_API_KEY is not configured"
-    model = (os.getenv("GROQ_MODEL", "").strip() or "llama-3.3-70b-versatile")
+    model = (os.getenv("GROQ_MODEL", "").strip() or "openai/gpt-oss-20b")
     payload = {
         "model": model,
         "temperature": 0.3,
