@@ -7,7 +7,7 @@ on:
       - "README.md"
       - ".github/workflows/autonomous-agent.yml"
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "3,13,23,33,43,53 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -35,8 +35,13 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_BASE_URL: ${{ vars.DEEPSEEK_BASE_URL }}
           DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+          GITHUB_SHA: ${{ github.sha }}
         run: python agent.py
       - name: Persist state and cycle report
+        if: always()
         run: |
           git config user.name "autonomous-opportunity-agent"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
