@@ -1,0 +1,50 @@
+{
+  "cycle": 4,
+  "started_at": "2026-12-23T00:34:31+00:00",
+  "query": "site:upwork.com/freelance-jobs/ PDF to Excel data extraction business",
+  "search_results": [
+    {
+      "title": "Download Adobe Acrobat Reader: Free PDF viewer",
+      "url": "https://get.adobe.com/reader/",
+      "snippet": "Download free Adobe Acrobat Reader software for your Windows, Mac OS and Android devices to view, print, and comment on PDF documents."
+    },
+    {
+      "title": "What is a PDF? Portable Document Format | Adobe Acrobat",
+      "url": "https://www.adobe.com/acrobat/about-adobe-pdf.html",
+      "snippet": "PDF is an abbreviation that stands for Portable Document Format. It's a versatile file format created by Adobe that gives people an easy, reliable way to present and exchange documents — regardless of the software, hardware, or operating systems being used by anyone who views them."
+    },
+    {
+      "title": "iLovePDF | Online PDF tools for PDF lovers",
+      "url": "https://www.ilovepdf.com/",
+      "snippet": "iLovePDF is an online service to work with PDF files completely free and easy to use. Merge PDF, split PDF, compress PDF, office to PDF, PDF to JPG and more!"
+    },
+    {
+      "title": "PDF Association – PDF’s technical community",
+      "url": "https://pdfa.org/",
+      "snippet": "Recognizing the International Day of Persons with Disabilities and the critical role of Tagged PDF in ensuring accessible documents. The latest Adobe PDF Library SDK update adds PDF/X-5n conversion support, expands Forms Extension compatibility, and introduces improvements to existing … Read more."
+    },
+    {
+      "title": "Acrobat Reader: PDF Editor - App Store",
+      "url": "https://apps.apple.com/us/app/acrobat-reader-pdf-editor/id469337564",
+      "snippet": "Adobe Acrobat Reader is the free PDF reader for opening, reading, filling in, signing and commenting on PDFs on your iPhone or iPad. It’s the world’s most trusted PDF reader, PDF editor and PDF maker, with more than 635 million installs and an App Store Editors’ Choice award."
+    },
+    {
+      "title": "Adobe Acrobat | Login, Create, Edit and more PDF tools",
+      "url": "https://acrobat.adobe.com/",
+      "snippet": "Adobe Acrobat online services let you work with PDFs in any browser. Create, convert, compress, edit, fill, sign, and share files. Sign in to get started."
+    },
+    {
+      "title": "PDF Viewer | Open PDFs Online with Our Free PDF Reader",
+      "url": "https://smallpdf.com/pdf-reader",
+      "snippet": "View and read PDFs online for free, with no registration or software installation needed. Open your file in any browser, then read, annotate, fill, or share it from one place. Our PDF Reader is more than it may seem."
+    },
+    {
+      "title": "PDF reader: The original PDF solution | Adobe Acrobat Reader",
+      "url": "https://www.adobe.com/acrobat/pdf-reader.html",
+      "snippet": "Open and read any PDF exactly as it was intended, with fonts, layouts, and embedded content preserved. Adobe Acrobat Reader works on Windows, Mac, iOS, and Android."
+    }
+  ],
+  "decision": null,
+  "model_error": "DEEPSEEK_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
