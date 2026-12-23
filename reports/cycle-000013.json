@@ -1,0 +1,53 @@
+{
+  "cycle": 13,
+  "started_at": "2026-12-23T21:50:55+00:00",
+  "finished_at": "2026-12-23T21:50:55+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "51446454488",
+    "run_attempt": "1",
+    "commit_sha": "35176f37d95e63f72b726657097ca45c349c354f"
+  },
+  "query": "site:upwork.com/freelance-jobs/ QuickBooks cleanup bookkeeping reconciliation",
+  "search_results": [
+    {
+      "title": "QuickBooks®: Official Site | Smart Tools. Better Business.",
+      "url": "https://quickbooks.intuit.com/",
+      "snippet": "QuickBooks connects to your bank and apps to automate bookkeeping, invoicing, bill pay, payroll, and financial reporting. Built-in Intuit Intelligence and AI-powered tools give you real-time visibility and smarter insights into cash flow and performance as you grow."
+    },
+    {
+      "title": "QuickBooks Online Login: Sign in to Access Your QuickBooks ...",
+      "url": "https://quickbooks.intuit.com/login/",
+      "snippet": "QuickBooks makes online accounting easy. Log in to your QuickBooks Online account to keep track of the money you spend and to see how much money you're making."
+    },
+    {
+      "title": "Intuit Accounts - Sign In",
+      "url": "https://accounts.quickbooks.com/index.html",
+      "snippet": "Intuit, QuickBooks, QB, TurboTax, ProConnect, Credit Karma, and Mailchimp are registered trademarks of Intuit Inc. Terms and conditions, features, support, pricing, and service options subject to change without notice."
+    },
+    {
+      "title": "QuickBooks Downloads",
+      "url": "https://downloads.quickbooks.com/app/qbdt/products",
+      "snippet": "Manage all your purchased QuickBooks products. You can now. Note: If you recently bought QuickBooks from a retail store, use standard setup. Still need help accessing QuickBooks? How do I find my license and product numbers? What if I just need to update my software? Why isn't my version of QuickBooks available to download?"
+    },
+    {
+      "title": "QuickBooks Online",
+      "url": "https://qbdtipd.qbinproduct.intuit.com/online/qbo-simple-start/",
+      "snippet": "QuickBooks Online takes care of updates automatically, ensuring you always have the latest version. Count on updates that include the latest security capabilities, and have peace of mind knowing your data is protected. Once your data is online, hop on a free guided setup call with a live expert."
+    },
+    {
+      "title": "Intuit QuickBooks Online® Accounting Software Online",
+      "url": "https://onboard.app.intuit.com/",
+      "snippet": "The application flow config is required to render the flow."
+    },
+    {
+      "title": "Intuit - Your QuickBooks Account",
+      "url": "https://camps.intuit.com/",
+      "snippet": "You can manage all your account maintenance related information for QuickBooks from a single dashboard on Customer Account Management Portal. Few of the activities you can perform are: Tell us your email/user id and we'll check if you've an Intuit account or help you create one. New to Customer Account Maintenance Portal?"
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
