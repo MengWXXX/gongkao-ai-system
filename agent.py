@@ -111,44 +111,112 @@ def search_web(query):
         errors.append("DuckDuckGo: " + str(err))
     return [{"error": "; ".join(errors), "query": query}]
 
-def call_model(prompt):
-    api_key = os.getenv("DEEPSEEK_API_KEY", "").strip()
+def _json_from_text(content):
+    """Parse model JSON, tolerating accidental Markdown fences."""
+    text = (content or "").strip()
+    fence = chr(96) * 3
+    if text.startswith(fence):
+        text = re.sub(r"^" + re.escape(fence) + r"(?:json)?\s*|\s*" + re.escape(fence) + r"$", "", text, flags=re.I).strip()
+    try:
+        return json.loads(text)
+    except Exception:
+        match = re.search(r"\{.*\}", text, flags=re.S)
+        if match:
+            return json.loads(match.group(0))
+        raise ValueError("Model did not return valid JSON")
+
+
+SYSTEM_PROMPT = (
+    "You are an autonomous but cautious micro-business operator. "
+    "Use only evidence in the supplied search results. Never invent customer contact, "
+    "orders, revenue, payments, or completed actions. Do not send messages or spend money. "
+    "Find one concrete, legally safe opportunity that can be delivered digitally. "
+    "Prefer a reachable buyer with a clearly evidenced need. Return strict JSON with keys: "
+    "opportunity, evidence, buyer_profile, service_offer, suggested_price_usd, "
+    "next_action, action_completed, risks, confidence_0_to_1. "
+    "If evidence is weak, say so and choose a better search angle."
+)
+
+
+def _call_gemini(prompt):
+    api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
-        return None, "DEEPSEEK_API_KEY is not configured"
-    base = os.getenv("DEEPSEEK_BASE_URL", "https://api.deepseek.com").strip().rstrip("/")
-    model = os.getenv("DEEPSEEK_MODEL", "deepseek-chat").strip()
+        return None, "GEMINI_API_KEY is not configured"
+    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
+    url = (
+        "https://generativelanguage.googleapis.com/v1beta/models/"
+        + urllib.parse.quote(model, safe="")
+        + ":generateContent?key="
+        + urllib.parse.quote(api_key, safe="")
+    )
+    payload = {
+        "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.3,
+            "responseMimeType": "application/json",
+        },
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode(),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=55) as response:
+            result = json.loads(response.read().decode("utf-8"))
+        content = result["candidates"][0]["content"]["parts"][0]["text"]
+        return _json_from_text(content), None
+    except Exception as exc:
+        return None, "Gemini call failed: " + str(exc)
+
+
+def _call_groq(prompt):
+    api_key = os.getenv("GROQ_API_KEY", "").strip()
+    if not api_key:
+        return None, "GROQ_API_KEY is not configured"
+    model = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile").strip()
     payload = {
         "model": model,
         "temperature": 0.3,
         "messages": [
-            {"role": "system", "content": (
-                "You are an autonomous but cautious micro-business operator. "
-                "Use only evidence in the supplied search results. Never invent customer contact, "
-                "orders, revenue, payments, or completed actions. Do not send messages or spend money. "
-                "Find one concrete, legally safe opportunity that can be delivered digitally. "
-                "Prefer a reachable buyer with a clearly evidenced need. Return strict JSON with keys: "
-                "opportunity, evidence, buyer_profile, service_offer, suggested_price_usd, "
-                "next_action, action_completed, risks, confidence_0_to_1. "
-                "If evidence is weak, say so and choose a better search angle."
-            )},
+            {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": prompt},
         ],
         "response_format": {"type": "json_object"},
     }
-    data = json.dumps(payload).encode()
     req = urllib.request.Request(
-        base + "/chat/completions",
-        data=data,
-        headers={"Authorization": "Bearer " + api_key, "Content-Type": "application/json"},
+        "https://api.groq.com/openai/v1/chat/completions",
+        data=json.dumps(payload).encode(),
+        headers={
+            "Authorization": "Bearer " + api_key,
+            "Content-Type": "application/json",
+        },
         method="POST",
     )
     try:
         with urllib.request.urlopen(req, timeout=55) as response:
             result = json.loads(response.read().decode("utf-8"))
         content = result["choices"][0]["message"]["content"]
-        return json.loads(content), None
+        return _json_from_text(content), None
     except Exception as exc:
-        return None, f"model call failed: {exc}"
+        return None, "Groq call failed: " + str(exc)
+
+
+def call_model(prompt):
+    """Try free providers in priority order; never silently fall back to paid services."""
+    errors = []
+    providers = [
+        ("gemini", _call_gemini),
+        ("groq", _call_groq),
+    ]
+    for provider, call in providers:
+        decision, error = call(prompt)
+        if decision is not None:
+            return decision, None, provider
+        errors.append(error or provider + " returned no decision")
+    return None, " | ".join(errors), None
 
 def main():
     started = now()
@@ -200,7 +268,7 @@ def main():
         )
     }, ensure_ascii=False)
 
-    decision, error = call_model(prompt)
+    decision, error, model_provider = call_model(prompt)
     record = {
         "cycle": cycle,
         "started_at": started,
@@ -209,6 +277,7 @@ def main():
         "query": query,
         "search_results": results,
         "decision": decision,
+        "model_provider": model_provider,
         "model_error": error,
         "status": "analysis_completed" if decision else "research_only_model_unavailable",
     }
@@ -244,6 +313,7 @@ def main():
         "finished_at": record["finished_at"],
         "status": record["status"],
         "query": query,
+        "model_provider": model_provider,
         "model_error": error,
         "results_found": len([x for x in results if "title" in x]),
         "decision": decision,
