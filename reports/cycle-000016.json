@@ -1,0 +1,28 @@
+{
+  "cycle": 16,
+  "started_at": "2026-12-24T15:53:13+00:00",
+  "finished_at": "2026-12-24T15:53:13+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "51619002163",
+    "run_attempt": "1",
+    "commit_sha": "490e37f9dcacb4622ad21a4855dc7aea519ed21d"
+  },
+  "query": "site:upwork.com/freelance-jobs/ accounts receivable spreadsheet reconciliation",
+  "search_results": [
+    {
+      "title": "ICON INFRASTRUCTURE PARTNERS III, L.P. - Companies House",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/LP016470/filing-history",
+      "snippet": "ICON INFRASTRUCTURE PARTNERS III, L.P. - Free company information from Companies House including registered office address, filing history, accounts, annual return, officers, charges, business..."
+    },
+    {
+      "title": "ICON INFRASTRUCTURE PARTNERS III, L.P. more information - Find and ...",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/LP016470/more",
+      "snippet": "ICON INFRASTRUCTURE PARTNERS III, L.P. - Free company information from Companies House including registered office address, filing history, accounts, annual return, officers, charges, business..."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
