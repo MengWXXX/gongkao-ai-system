@@ -1,0 +1,58 @@
+{
+  "cycle": 17,
+  "started_at": "2026-12-24T20:55:19+00:00",
+  "finished_at": "2026-12-24T20:55:19+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "51665428639",
+    "run_attempt": "1",
+    "commit_sha": "8f98fb9c2e0eeb28f1042ed005230d2784928eeb"
+  },
+  "query": "site:upwork.com/freelance-jobs/ HVAC contractor job costing spreadsheet",
+  "search_results": [
+    {
+      "title": "What Does HVAC Stand For? | HVAC Meaning Explained - Carrier",
+      "url": "https://www.carrier.com/us/en/residential/hvac-resources/hvac-meaning/",
+      "snippet": "HVAC stands for Heating, Ventilation and Air Conditioning. The term refers to the systems and equipment used to heat, cool and move air through a home. Depending on the equipment installed, an HVAC systems may also help manage ventilation, humidity and filtration."
+    },
+    {
+      "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC IN HOUSTON, TX ... - Yelp",
+      "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Houston%2C+TX",
+      "snippet": "What are people saying about heating & air conditioning/hvac services in Houston, TX? This is a review for a heating & air conditioning/hvac business in Houston, TX:"
+    },
+    {
+      "title": "Best heating and air conditioning pros near Houston, TX",
+      "url": "https://www.angi.com/companylist/us/tx/houston/hvac.htm",
+      "snippet": "Read verified reviews and see ratings for Houston, TX heating and air conditioning pros for free! This list will help you pick the right heating and air conditioning pros in Houston, TX."
+    },
+    {
+      "title": "14 Best HVAC Companies in Houston, TX of 2026 - ConsumerAffairs",
+      "url": "https://www.consumeraffairs.com/homeowners/hvac-repair-houston.html",
+      "snippet": "Looking for heating and air conditioning companies in Houston, TX? Our top HVAC companies include Cool Care, Air Tech and EZ Comfort."
+    },
+    {
+      "title": "Commercial HVAC Houston Texas | S&S HVAC",
+      "url": "https://sshvac.com/",
+      "snippet": "Houston’s trusted commercial and industrial HVAC equipment provider. YOUR SOURCE FOR THE BEST EQUIPMENT, PARTS AND SERVICE FOR HYDRONIC EQUIPMENT AND SPECIALTY PRODUCTS IN THE GREATER HOUSTON, TEXAS MARKET."
+    },
+    {
+      "title": "Air Conditioning Repair Houston | HVAC & Plumbing | Air Specialist",
+      "url": "https://www.airspecialist.com/",
+      "snippet": "Air Conditioning Repair in Houston from Air Specialist with 24/7 Emergency service by licensed AC, heating, HVAC, and plumbing contractors."
+    },
+    {
+      "title": "The best HVAC companies in Houston - Chron",
+      "url": "https://www.chron.com/best/map/best-hvac-houston/",
+      "snippet": "Houston-based Vibrant Mechanical delivers reliable residential and commercial HVAC services with a strong focus on transparency, customer care, and long-term system performance."
+    },
+    {
+      "title": "Air Conditioning, Electrical & Plumbing | Air Tech of Houston, TX",
+      "url": "https://www.airtechofhouston.com/",
+      "snippet": "Air Tech provides HVAC, electrical and plumbing repair, installation and maintenance in Houston, TX. We are available 24/7 for emergency."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
