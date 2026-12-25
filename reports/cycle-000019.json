@@ -1,0 +1,58 @@
+{
+  "cycle": 19,
+  "started_at": "2026-12-25T07:38:02+00:00",
+  "finished_at": "2026-12-25T07:38:02+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "51748771805",
+    "run_attempt": "1",
+    "commit_sha": "80f06f60e144f95ef1192b416aa9401c7d3f44af"
+  },
+  "query": "site:upwork.com/freelance-jobs/ PDF to Excel data extraction business",
+  "search_results": [
+    {
+      "title": "Download Adobe Acrobat Reader: Free PDF viewer",
+      "url": "https://get.adobe.com/reader/",
+      "snippet": "Download free Adobe Acrobat Reader software for your Windows, Mac OS and Android devices to view, print, and comment on PDF documents."
+    },
+    {
+      "title": "What is a PDF? Portable Document Format | Adobe Acrobat",
+      "url": "https://www.adobe.com/acrobat/about-adobe-pdf.html",
+      "snippet": "PDF is an abbreviation that stands for Portable Document Format. It's a versatile file format created by Adobe that gives people an easy, reliable way to present and exchange documents — regardless of the software, hardware, or operating systems being used by anyone who views them."
+    },
+    {
+      "title": "iLovePDF | Online PDF tools for PDF lovers",
+      "url": "https://www.ilovepdf.com/",
+      "snippet": "iLovePDF is an online service to work with PDF files completely free and easy to use. Merge PDF, split PDF, compress PDF, office to PDF, PDF to JPG and more!"
+    },
+    {
+      "title": "PDF Association – PDF’s technical community",
+      "url": "https://pdfa.org/",
+      "snippet": "PDF is getting a provenance layer. It lives in the part tools discard. A PDF-specific provenance extension is moving through ISO, and Content Credentials ride inside a PDF as an embedded file."
+    },
+    {
+      "title": "Acrobat Reader: PDF Editor - App Store",
+      "url": "https://apps.apple.com/us/app/acrobat-reader-pdf-editor/id469337564",
+      "snippet": "Adobe Acrobat Reader is the free PDF reader for opening, reading, filling in, signing and commenting on PDFs on your iPhone or iPad. It’s the world’s most trusted PDF reader, PDF editor and PDF maker, with more than 635 million installs and an App Store Editors’ Choice award."
+    },
+    {
+      "title": "Adobe Acrobat | Login, Create, Edit and more PDF tools",
+      "url": "https://acrobat.adobe.com/",
+      "snippet": "Adobe Acrobat online services let you work with PDFs in any browser. Create, convert, compress, edit, fill, sign, and share files. Sign in to get started."
+    },
+    {
+      "title": "PDF Viewer | Open PDFs Online with Our Free PDF Reader",
+      "url": "https://smallpdf.com/pdf-reader",
+      "snippet": "View and read PDFs online for free, with no registration or software installation needed. Open your file in any browser, then read, annotate, fill, or share it from one place. Our PDF Reader is more than it may seem."
+    },
+    {
+      "title": "PDF reader: The original PDF solution | Adobe Acrobat Reader",
+      "url": "https://www.adobe.com/acrobat/pdf-reader.html",
+      "snippet": "Get Adobe Acrobat Reader, the free PDF reader for desktop and mobile. View, share, sign, leave comments, and collaborate on PDFs for free on Windows, Mac, iOS, and Android."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
