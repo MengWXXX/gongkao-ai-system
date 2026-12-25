@@ -1,0 +1,58 @@
+{
+  "cycle": 20,
+  "started_at": "2026-12-25T15:10:29+00:00",
+  "finished_at": "2026-12-25T15:10:29+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "51804896442",
+    "run_attempt": "1",
+    "commit_sha": "dda1d5f44c415656a1012e0c134a0fb19dbc7cf3"
+  },
+  "query": "site:upwork.com/freelance-jobs/ Excel data cleanup small business fixed price",
+  "search_results": [
+    {
+      "title": "Microsoft Excel: AI Online Free Spreadsheet Software",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/excel",
+      "snippet": "Try Microsoft Excel, an AI-powered spreadsheet software with Copilot for formulas, charts, and analysis. Work online for free, on any device with Microsoft 365."
+    },
+    {
+      "title": "#1 Excel Tutorial on the Net - Excel Easy",
+      "url": "https://www.excel-easy.com/",
+      "snippet": "Want to learn Excel quickly? Looking for a fully illustrated Excel tutorial? Using Excel 2026-2007? Looking for free Excel training?"
+    },
+    {
+      "title": "Create Excel spreadsheets online for free | Microsoft Excel",
+      "url": "https://excel.cloud.microsoft/create/en/spreadsheet-maker/",
+      "snippet": "Create, edit, and share spreadsheets online for free with Excel for the web using a Microsoft account. Access core features like formulas, tables, and real-time collaboration to complete everyday spreadsheet needs like budgets, project plans, and forecasting."
+    },
+    {
+      "title": "Excel Definition - What Microsoft Excel Is & How It’s Used",
+      "url": "https://corporatefinanceinstitute.com/resources/excel/excel-definition-overview/",
+      "snippet": "What is Excel? Learn the definition of Excel, how it works, and how it’s used in business, finance, and data analysis. Get started with free Excel resources."
+    },
+    {
+      "title": "Sign in to your account",
+      "url": "https://www.office.com/launch/Excel",
+      "snippet": "Terms of use Privacy & cookies ..."
+    },
+    {
+      "title": "Microsoft Excel - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Excel",
+      "snippet": "Microsoft Excel, or simply Excel, is a spreadsheet editor developed by Microsoft for Windows, macOS, Android, iOS and iPadOS. It features calculation or computation capabilities, graphing tools, pivot tables, and a macro programming language called Visual Basic for Applications (VBA)."
+    },
+    {
+      "title": "Get help with Excel | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/excel/",
+      "snippet": "Find Microsoft Excel help and learning resources. Explore how-to articles, guides, training videos, and tips to efficiently use Excel."
+    },
+    {
+      "title": "Microsoft Excel - App Store",
+      "url": "https://apps.apple.com/us/app/microsoft-excel/id586683407",
+      "snippet": "Create templates, edit spreadsheets, organise charts and share with ease when you download Microsoft Excel. Tables and Spreadsheets: Create, Calculate and Analyse • Jump-start your budget, task list, accounting or financial analysis with Excel’s modern templates."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
