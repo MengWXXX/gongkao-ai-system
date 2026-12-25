@@ -1,0 +1,58 @@
+{
+  "cycle": 21,
+  "started_at": "2026-12-25T20:32:22+00:00",
+  "finished_at": "2026-12-25T20:32:23+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "51844032134",
+    "run_attempt": "1",
+    "commit_sha": "451ba01fd1abb7489134d29a9c8915dad1127a3f"
+  },
+  "query": "site:upwork.com/freelance-jobs/ accounts receivable spreadsheet reconciliation",
+  "search_results": [
+    {
+      "title": "Sign in - Google Accounts",
+      "url": "https://accounts.google.com/",
+      "snippet": "Forgot email? Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode."
+    },
+    {
+      "title": "Sign in to your account",
+      "url": "https://myaccount.microsoft.com/",
+      "snippet": "No account? Create one! Can’t access your account? Terms of use Privacy & cookies ..."
+    },
+    {
+      "title": "Microsoft account | Sign In or Create Your Account Today – Microsoft",
+      "url": "https://account.microsoft.com/account",
+      "snippet": "Manage your account from a single dashboard, including payment information, purchases, subscriptions, and more. Access all your Microsoft apps, services, and games with one account. Whatever you’re doing, wherever you are, just go. Your account profile and preferences sync across all your devices. Wherever you are, it’s all here."
+    },
+    {
+      "title": "Google Account",
+      "url": "https://myaccount.google.com/intro/security",
+      "snippet": "To review and adjust your security settings and get recommendations to help you keep your account secure, sign in to your account."
+    },
+    {
+      "title": "Intuit Accounts - Sign In",
+      "url": "https://accounts.intuit.com/index.html",
+      "snippet": "By selecting Sign in for your Intuit Account, you agree to our Terms. Our Privacy Policy applies to your personal data. New to Intuit?"
+    },
+    {
+      "title": "Google Account",
+      "url": "https://myaccount.google.com/intro/personal-info",
+      "snippet": "To edit the info that you use on Google services, like your name and photo, sign in to your account. You can also choose what personal info to show when you interact with others on Google..."
+    },
+    {
+      "title": "Create a Google Account - Computer - Google Account Help",
+      "url": "https://support.google.com/accounts/answer/27441?hl=en&co=GENIE.Platform%3DDesktop",
+      "snippet": "Go to the Google Account sign in page. Click Create account. Google will suggest Gmail addresses for you. You can select one of the suggested addresses, create your own Gmail address, or choose..."
+    },
+    {
+      "title": "Google Account Help",
+      "url": "https://support.google.com/accounts/?hl=en",
+      "snippet": "Official Google Account Help Center where you can find tips and tutorials on using Google Account and other answers to frequently asked questions."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
