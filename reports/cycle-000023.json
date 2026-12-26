@@ -1,0 +1,53 @@
+{
+  "cycle": 23,
+  "started_at": "2026-12-26T06:30:35+00:00",
+  "finished_at": "2026-12-26T06:30:35+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "51909484546",
+    "run_attempt": "1",
+    "commit_sha": "4932df2d88a64660e088fe655880647b634dc961"
+  },
+  "query": "site:upwork.com/freelance-jobs/ QuickBooks cleanup bookkeeping reconciliation",
+  "search_results": [
+    {
+      "title": "QuickBooks®: Official Site | Smart Tools. Better Business.",
+      "url": "https://quickbooks.intuit.com/",
+      "snippet": "QuickBooks is scalable, cloud-based accounting software for all types of businesses. It brings your finances, workflows, and business tools together in one place so you can run more of your operations from a single platform."
+    },
+    {
+      "title": "QuickBooks Online Login: Sign in to Access Your QuickBooks ...",
+      "url": "https://quickbooks.intuit.com/login/",
+      "snippet": "QuickBooks makes online accounting easy. Log in to your QuickBooks Online account to keep track of the money you spend and to see how much money you're making."
+    },
+    {
+      "title": "Intuit Accounts - Sign In",
+      "url": "https://accounts.quickbooks.com/index.html",
+      "snippet": "Intuit, QuickBooks, QB, TurboTax, ProConnect, Credit Karma, and Mailchimp are registered trademarks of Intuit Inc. Terms and conditions, features, support, pricing, and service options subject to change without notice."
+    },
+    {
+      "title": "QuickBooks Downloads",
+      "url": "https://downloads.quickbooks.com/app/qbdt/products",
+      "snippet": "Looking for advice from other business owners? Visit our QuickBooks Community Site"
+    },
+    {
+      "title": "Intuit - Your QuickBooks Account",
+      "url": "https://camps.intuit.com/",
+      "snippet": "You can manage all your account maintenance related information for QuickBooks from a single dashboard on Customer Account Management Portal. Few of the activities you can perform are: Tell us your email/user id and we'll check if you've an Intuit account or help you create one. New to Customer Account Maintenance Portal?"
+    },
+    {
+      "title": "Intuit Accounts - Sign In",
+      "url": "https://paychecks.intuit.com/",
+      "snippet": "Intuit, QuickBooks, QB, TurboTax, ProConnect, Credit Karma, and Mailchimp are registered trademarks of Intuit Inc. Terms and conditions, features, support, pricing, and service options subject to change without notice."
+    },
+    {
+      "title": "Intuit®: Outdo your financial goals—all in one place",
+      "url": "https://www.intuit.com/",
+      "snippet": "Available with Intuit Experts and TurboTax expert services. Johan co-built 3sixteen, a 22-year-old independent denim brand, using QuickBooks to handle supply chain shocks while growing steady, profitable, direct-to-consumer sales."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
