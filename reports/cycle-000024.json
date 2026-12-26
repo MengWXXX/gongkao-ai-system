@@ -1,0 +1,58 @@
+{
+  "cycle": 24,
+  "started_at": "2026-12-26T13:37:50+00:00",
+  "finished_at": "2026-12-26T13:37:50+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "51955479553",
+    "run_attempt": "1",
+    "commit_sha": "4870aa2f9bcb73bf21b0c9937c7d7afc53164225"
+  },
+  "query": "site:upwork.com/freelance-jobs/ PDF to Excel data extraction business",
+  "search_results": [
+    {
+      "title": "Download Adobe Acrobat Reader: Free PDF viewer",
+      "url": "https://get.adobe.com/reader/",
+      "snippet": "Download free Adobe Acrobat Reader software for your Windows, Mac OS and Android devices to view, print, and comment on PDF documents."
+    },
+    {
+      "title": "What is a PDF? Portable Document Format | Adobe Acrobat",
+      "url": "https://www.adobe.com/acrobat/about-adobe-pdf.html",
+      "snippet": "Learn what a PDF file is and the meaning of PDF. Adobe created the Portable Document Format to help people connect through electronic document exchange."
+    },
+    {
+      "title": "iLovePDF | Online PDF tools for PDF lovers",
+      "url": "https://www.ilovepdf.com/",
+      "snippet": "iLovePDF is an online service to work with PDF files completely free and easy to use. Merge PDF, split PDF, compress PDF, office to PDF, PDF to JPG and more!"
+    },
+    {
+      "title": "PDF Association – PDF’s technical community",
+      "url": "https://pdfa.org/",
+      "snippet": "Visit PDF Association staff ‘s profile. The PDF Association will soon launch a next-generation online PDF Reference as PDF’s free, living specification in both HTML and … Read more"
+    },
+    {
+      "title": "Acrobat Reader: PDF Editor - App Store",
+      "url": "https://apps.apple.com/us/app/acrobat-reader-pdf-editor/id469337564",
+      "snippet": "Download Acrobat Reader: PDF Editor by Adobe Inc. on the App Store. See screenshots, ratings and reviews, user tips, and more apps like Acrobat Reader: PDF…"
+    },
+    {
+      "title": "Adobe Acrobat | Login, Create, Edit and more PDF tools",
+      "url": "https://acrobat.adobe.com/",
+      "snippet": "Adobe Acrobat online services let you work with PDFs in any browser. Create, convert, compress, edit, fill, sign, and share files. Sign in to get started."
+    },
+    {
+      "title": "PDF Viewer | Open PDFs Online with Our Free PDF Reader",
+      "url": "https://smallpdf.com/pdf-reader",
+      "snippet": "Open and read PDFs online with this fast PDF viewer. Forget software signups and downloads. Our online PDF reader lets you view PDFs in your browser for free."
+    },
+    {
+      "title": "PDF reader: The original PDF solution | Adobe Acrobat Reader",
+      "url": "https://www.adobe.com/acrobat/pdf-reader.html",
+      "snippet": "Enjoy the best free PDF reader with Adobe. Acrobat Reader lets you read, sign, comment, and interact with any type of PDF file."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
