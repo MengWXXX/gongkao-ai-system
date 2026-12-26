@@ -1,7 +1,7 @@
 {
-  "cycle": 21,
+  "cycle": 22,
   "created_at": "2026-12-23T00:00:00+00:00",
-  "last_query_index": 1,
+  "last_query_index": 2,
   "history": [
     {
       "cycle": 1,
@@ -149,6 +149,13 @@
       "query": "site:upwork.com/freelance-jobs/ accounts receivable spreadsheet reconciliation",
       "status": "research_only_model_unavailable",
       "summary": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured"
+    },
+    {
+      "cycle": 22,
+      "at": "2026-12-26T00:29:57+00:00",
+      "query": "site:upwork.com/freelance-jobs/ HVAC contractor job costing spreadsheet",
+      "status": "research_only_model_unavailable",
+      "summary": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured"
     }
   ],
   "rules": [
@@ -159,13 +166,13 @@
     "Never claim a customer was contacted unless an actual authorized send is recorded.",
     "Stop and report if credentials or permissions are missing; do not fabricate progress."
   ],
-  "last_run_at": "2026-12-25T20:32:23+00:00",
+  "last_run_at": "2026-12-26T00:29:57+00:00",
   "heartbeat": {
-    "cycle": 21,
-    "started_at": "2026-12-25T20:32:22+00:00",
-    "finished_at": "2026-12-25T20:32:23+00:00",
+    "cycle": 22,
+    "started_at": "2026-12-26T00:29:57+00:00",
+    "finished_at": "2026-12-26T00:29:57+00:00",
     "event": "schedule",
-    "run_id": "51844032134",
+    "run_id": "51871039132",
     "status": "research_only_model_unavailable"
   }
 }

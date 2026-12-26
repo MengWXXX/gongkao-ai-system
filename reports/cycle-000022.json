@@ -1,0 +1,58 @@
+{
+  "cycle": 22,
+  "started_at": "2026-12-26T00:29:57+00:00",
+  "finished_at": "2026-12-26T00:29:57+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "51871039132",
+    "run_attempt": "1",
+    "commit_sha": "7494ba14f2da8780df886b3d49c1eab27206a0b3"
+  },
+  "query": "site:upwork.com/freelance-jobs/ HVAC contractor job costing spreadsheet",
+  "search_results": [
+    {
+      "title": "What Does HVAC Stand For? | HVAC Meaning Explained - Carrier",
+      "url": "https://www.carrier.com/us/en/residential/hvac-resources/hvac-meaning/",
+      "snippet": "HVAC stands for Heating, Ventilation and Air Conditioning. The term refers to the systems and equipment used to heat, cool and move air through a home. Depending on the equipment installed, an HVAC systems may also help manage ventilation, humidity and filtration."
+    },
+    {
+      "title": "Heating, ventilation, and air conditioning - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/Heating,_ventilation,_and_air_conditioning",
+      "snippet": "HVAC systems can provide ventilation and maintain pressure relationships between spaces. The means of air delivery and removal from spaces is known as room air distribution. [1] In modern buildings, the design, installation, and control systems of these functions are integrated into one or more HVAC systems."
+    },
+    {
+      "title": "The Best 10 Heating & Air Conditioning/HVAC near Clio, MI 48420",
+      "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Clio%2C+MI+48420",
+      "snippet": "\"I have used D &B for repairs on my houses on many occasions. They were very professional, friendly, clean and affordable. Would recommend for any work...\" more. What are some popular services for heating & air conditioning/hvac?"
+    },
+    {
+      "title": "What Is HVAC and How Does It Work? - This Old House",
+      "url": "https://www.thisoldhouse.com/heating-cooling/what-is-hvac",
+      "snippet": "What Is HVAC and How Does It Work? HVAC stands for for heating, ventilation, and air conditioning. It’s used to reference any system that heats or cools indoor air. Your HVAC system— which includes your heating, ventilation, and air conditioning— controls your home’s indoor temperature and humidity."
+    },
+    {
+      "title": "HVAC | System, Description, & Facts | Britannica",
+      "url": "https://www.britannica.com/technology/HVAC",
+      "snippet": "HVAC, mechanical system used to control the temperature, humidity, and movement of air throughout a building or other indoor space. HVAC systems are used extensively in homes and businesses for comfort as well as safety from extreme weather or the effects of poor air circulation."
+    },
+    {
+      "title": "What Is HVAC? A Comprehensive Guide | HVAC.com",
+      "url": "https://www.hvac.com/expert-advice/what-is-hvac/",
+      "snippet": "HVAC stands for Heating, Ventilation, and Air Conditioning and includes all of the heating and cooling equipment that you rely on to stay safe and comfortable throughout the year – whether it's cold and icy or hot and humid outside."
+    },
+    {
+      "title": "HVAC System vs. HVAC Unit: Types, Costs & How It Works | Carrier",
+      "url": "https://www.carrier.com/us/en/residential/hvac-resources/types-of-hvac-systems-and-hvac-units/",
+      "snippet": "Common residential HVAC configurations include split systems, ductless mini splits, packaged systems and geothermal systems. Homes may also use boilers, furnaces, heat pumps or hybrid combinations depending on the heating and cooling design."
+    },
+    {
+      "title": "What Is HVAC? What Does 'HVAC' Really Stand For? - Bob Vila",
+      "url": "https://www.bobvila.com/articles/what-is-hvac/",
+      "snippet": "A: HVAC is the heating, ventilation, and air conditioning system used to regulate the air within a building. These systems provide comfort within a home and can even improve the quality of air..."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
