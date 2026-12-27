@@ -1,0 +1,58 @@
+{
+  "cycle": 29,
+  "started_at": "2026-12-27T14:46:46+00:00",
+  "finished_at": "2026-12-27T14:46:47+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "52125058478",
+    "run_attempt": "1",
+    "commit_sha": "52c1cf9e681048a1c03e1b719d66768856346b41"
+  },
+  "query": "site:upwork.com/freelance-jobs/ PDF to Excel data extraction business",
+  "search_results": [
+    {
+      "title": "Download Adobe Acrobat Reader: Free PDF viewer",
+      "url": "https://get.adobe.com/reader/",
+      "snippet": "Download free Adobe Acrobat Reader software for your Windows, Mac OS and Android devices to view, print, and comment on PDF documents."
+    },
+    {
+      "title": "iLovePDF | Online PDF tools for PDF lovers",
+      "url": "https://www.ilovepdf.com/",
+      "snippet": "iLovePDF is an online service to work with PDF files completely free and easy to use. Merge PDF, split PDF, compress PDF, office to PDF, PDF to JPG and more!"
+    },
+    {
+      "title": "Adobe Acrobat | Login, Create, Edit and more PDF tools",
+      "url": "https://acrobat.adobe.com/",
+      "snippet": "Adobe Acrobat online services let you work with PDFs in any browser. Create, convert, compress, edit, fill, sign, and share files. Sign in to get started."
+    },
+    {
+      "title": "acrobat.adobe.com",
+      "url": "https://acrobat.adobe.com/us/en/acrobat/pdf-reader.html",
+      "snippet": "We would like to show you a description here but the site won’t allow us."
+    },
+    {
+      "title": "PDF Converter: Create & Convert PDF Files for Free - Smallpdf",
+      "url": "https://smallpdf.com/pdf-converter",
+      "snippet": "Convert any file into a high-quality PDF or convert PDFs to Word, Excel, PowerPoint, images, and other formats. Free and secure conversion without installation or account creation."
+    },
+    {
+      "title": "What is a PDF? Portable Document Format | Adobe Acrobat",
+      "url": "https://www.adobe.com/acrobat/about-adobe-pdf.html",
+      "snippet": "PDF is an abbreviation that stands for Portable Document Format. It's a versatile file format created by Adobe that gives people an easy, reliable way to present and exchange documents — regardless of the software, hardware, or operating systems being used by anyone who views them."
+    },
+    {
+      "title": "Easy to use Online PDF editor - Sejda",
+      "url": "https://www.sejda.com/pdf-editor",
+      "snippet": "Free, no watermarks or registration. Edit PDF files for free. Fill & sign PDFs. Change existing text and links. Find & replace text. Whiteout. Add text, images, links and annotations."
+    },
+    {
+      "title": "Free PDF Reader & Viewer for Windows and Mac | Foxit",
+      "url": "https://www.foxit.com/pdf-reader/",
+      "snippet": "Open and read PDFs, add comments, fill forms, and sign documents with Foxit's free PDF reader and viewer for Windows and Mac, now with AI document intelligence."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
