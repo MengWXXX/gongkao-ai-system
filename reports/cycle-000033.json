@@ -1,0 +1,58 @@
+{
+  "cycle": 33,
+  "started_at": "2026-12-28T10:09:31+00:00",
+  "finished_at": "2026-12-28T10:09:31+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "52272852496",
+    "run_attempt": "1",
+    "commit_sha": "6be18e5406bf43a01b1b9a3239c2982da65b3e55"
+  },
+  "query": "site:upwork.com/freelance-jobs/ QuickBooks cleanup bookkeeping reconciliation",
+  "search_results": [
+    {
+      "title": "QuickBooks®: Official Site | Smart Tools. Better Business.",
+      "url": "https://quickbooks.intuit.com/",
+      "snippet": "QuickBooks is scalable, cloud-based accounting software for all types of businesses. It brings your finances, workflows, and business tools together in one place so you can run more of your operations from a single platform. QuickBooks connects to your bank and apps to automate bookkeeping, invoicing, bill pay, payroll, and financial reporting."
+    },
+    {
+      "title": "QuickBooks Online Login: Sign in to Access Your QuickBooks Account",
+      "url": "https://quickbooks.intuit.com/login/",
+      "snippet": "QuickBooks makes online accounting easy. Log in to your QuickBooks Online account to keep track of the money you spend and to see how much money you're making."
+    },
+    {
+      "title": "Intuit Accounts - Sign In",
+      "url": "https://accounts.quickbooks.com/index.html",
+      "snippet": "Intuit, QuickBooks, QB, TurboTax, ProConnect, Credit Karma, and Mailchimp are registered trademarks of Intuit Inc. Terms and conditions, features, support, pricing, and service options subject to change without notice."
+    },
+    {
+      "title": "QuickBooks Downloads",
+      "url": "https://downloads.quickbooks.com/app/qbdt/products",
+      "snippet": "Download the QuickBooks application to manage your finances, track expenses, and simplify accounting tasks efficiently."
+    },
+    {
+      "title": "Intuit Accounts - Sign In",
+      "url": "https://accounts.intuit.com/app/sign-in",
+      "snippet": "By selecting Sign in for your Intuit Account, you agree to our Terms. Our Privacy Policy applies to your personal data."
+    },
+    {
+      "title": "Intuit - Your QuickBooks Account",
+      "url": "https://camps.intuit.com/",
+      "snippet": "Manage your products and subscriptions, update your contact and billing info, view order and payment history, manage authorized users and more"
+    },
+    {
+      "title": "QuickBooks Online",
+      "url": "https://qbdtipd.qbinproduct.intuit.com/online/qbo-simple-start/",
+      "snippet": "QuickBooks Online is great for businesses who need access to their business data from anywhere and real- time collaboration. Move your accounting online to take advantage of automatic data backup,** live insights from your accountant, automated workflows to reduce errors and increase efficiency, and reports that are tailored to your business."
+    },
+    {
+      "title": "Sign in to Access Your Intuit Products Account | Intuit",
+      "url": "https://www.intuit.com/sign-in/",
+      "snippet": "Account Support You can also reach out by calling Intuit Phone Support at 1-800-446-8848."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
