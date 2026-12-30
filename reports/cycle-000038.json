@@ -1,0 +1,58 @@
+{
+  "cycle": 38,
+  "started_at": "2026-12-30T00:10:34+00:00",
+  "finished_at": "2026-12-30T00:10:34+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "52643296964",
+    "run_attempt": "1",
+    "commit_sha": "9921e0cd0344ca4e51731f0b0f4eeea7308d9645"
+  },
+  "query": "site:upwork.com/freelance-jobs/ QuickBooks cleanup bookkeeping reconciliation",
+  "search_results": [
+    {
+      "title": "QuickBooks®: Official Site | Smart Tools. Better Business.",
+      "url": "https://quickbooks.intuit.com/",
+      "snippet": "QuickBooks connects to your bank and apps to automate bookkeeping, invoicing, bill pay, payroll, and financial reporting. Built-in Intuit Intelligence and AI-powered tools give you real-time visibility and smarter insights into cash flow and performance as you grow."
+    },
+    {
+      "title": "QuickBooks Online Login: Sign in to Access Your QuickBooks Account",
+      "url": "https://quickbooks.intuit.com/login/",
+      "snippet": "QuickBooks makes online accounting easy. Log in to your QuickBooks Online account to keep track of the money you spend and to see how much money you're making."
+    },
+    {
+      "title": "Intuit Accounts - Sign In",
+      "url": "https://accounts.quickbooks.com/index.html",
+      "snippet": "Intuit, QuickBooks, QB, TurboTax, ProConnect, Credit Karma, and Mailchimp are registered trademarks of Intuit Inc. Terms and conditions, features, support, pricing, and service options subject to change without notice."
+    },
+    {
+      "title": "QuickBooks Downloads",
+      "url": "https://downloads.quickbooks.com/app/qbdt/products",
+      "snippet": "Manage all your purchased QuickBooks products. You can now. Note: If you recently bought QuickBooks from a retail store, use standard setup. Still need help accessing QuickBooks? How do I find my license and product numbers? What if I just need to update my software? Why isn't my version of QuickBooks available to download?"
+    },
+    {
+      "title": "Intuit - Your QuickBooks Account",
+      "url": "https://camps.intuit.com/",
+      "snippet": "You can manage all your account maintenance related information for QuickBooks from a single dashboard on Customer Account Management Portal. Few of the activities you can perform are: Tell us your email/user id and we'll check if you've an Intuit account or help you create one. New to Customer Account Maintenance Portal?"
+    },
+    {
+      "title": "Intuit QuickBooks Certification Level 1",
+      "url": "https://academy.intuit.com/courses/intuit-quickbooks-certification-level-1",
+      "snippet": "If you're new to QuickBooks, our Level 1 Certificate will teach you how to deliver end-to-end accounting workflows. Two ways to get certified and earn your badge: Pass the exams in each module, or take one cumulative exam to test out. Either way, you'll earn your QuickBooks Level 1 certification."
+    },
+    {
+      "title": "Intuit®: Outdo your financial goals—all in one place",
+      "url": "https://www.intuit.com/",
+      "snippet": "Available with Intuit Experts and TurboTax expert services. Johan co-built 3sixteen, a 22-year-old independent denim brand, using QuickBooks to handle supply chain shocks while growing steady, profitable, direct-to-consumer sales."
+    },
+    {
+      "title": "Sign in to Access Your Intuit Products Account | Intuit",
+      "url": "https://www.intuit.com/sign-in/",
+      "snippet": "Log in or sign up to access and use Intuit products including TurboTax, Credit Karma, QuickBooks, Mailchimp, and professional accounting software."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
