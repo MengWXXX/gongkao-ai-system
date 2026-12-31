@@ -1,0 +1,58 @@
+{
+  "cycle": 44,
+  "started_at": "2026-12-31T16:39:21+00:00",
+  "finished_at": "2026-12-31T16:39:21+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "53001231336",
+    "run_attempt": "1",
+    "commit_sha": "313e20d9422df669927a976af09a3ac66fc80c1b"
+  },
+  "query": "site:upwork.com/freelance-jobs/ PDF to Excel data extraction business",
+  "search_results": [
+    {
+      "title": "MDPI",
+      "url": "https://www.mdpi.com/1996-1944/18/17/4132/pdf",
+      "snippet": "%PDF-1.5 %âãÏÓ 1 0 obj >/Subtype/Link/Border[0 0 0]/Rect[34.72 332.19 87.74 351.19]>> endobj 3 0 obj >> endobj 4 0 obj >> endobj 5 0 obj > endobj 6 0 obj > endobj 7 0 obj > en"
+    },
+    {
+      "title": "MDPI",
+      "url": "https://www.mdpi.com/1996-1944/18/10/2206/pdf?version=1747040754",
+      "snippet": "MDPI"
+    },
+    {
+      "title": "MDPI",
+      "url": "https://www.mdpi.com/1996-1944/18/15/3675/pdf",
+      "snippet": "MDPI"
+    },
+    {
+      "title": "MDPI",
+      "url": "https://www.mdpi.com/1996-1944/18/18/4279/pdf?version=1757932512",
+      "snippet": "MDPI"
+    },
+    {
+      "title": "MDPI",
+      "url": "https://www.mdpi.com/1996-1944/18/17/4126/pdf?version=1756818163",
+      "snippet": "MDPI"
+    },
+    {
+      "title": "Flexible Pressure Sensors Based on Polyvinylidene Fluoride: A ... - MDPI",
+      "url": "https://www.mdpi.com/1996-1944/18/3/615",
+      "snippet": "Based on a comprehensive summary of recent representative studies, we propose rational perspectives and strategies regarding PVDF-based piezoelectric sensors and provide some new insights for the research and industrial communities. 1. Introduction."
+    },
+    {
+      "title": "MDPI",
+      "url": "https://www.mdpi.com/1996-1944/18/5/1055/pdf?version=1740647550",
+      "snippet": "MDPI"
+    },
+    {
+      "title": "MDPI",
+      "url": "https://www.mdpi.com/1996-1944/18/19/4620/pdf",
+      "snippet": "MDPI"
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
