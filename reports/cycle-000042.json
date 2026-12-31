@@ -1,0 +1,58 @@
+{
+  "cycle": 42,
+  "started_at": "2026-12-31T01:23:36+00:00",
+  "finished_at": "2026-12-31T01:23:36+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "52878157898",
+    "run_attempt": "1",
+    "commit_sha": "1f699399b8a4b83889f57095284df3c25e47d04d"
+  },
+  "query": "site:upwork.com/freelance-jobs/ HVAC contractor job costing spreadsheet",
+  "search_results": [
+    {
+      "title": "What Does HVAC Stand For? | HVAC Meaning Explained - Carrier",
+      "url": "https://www.carrier.com/us/en/residential/hvac-resources/hvac-meaning/",
+      "snippet": "Discover the HVAC meaning and how these systems heat, cool, and improve indoor air quality. Learn about HVAC components, efficiency, and smart controls."
+    },
+    {
+      "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC IN PORT ANGELES, WA ... - Yelp",
+      "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Port+Angeles%2C+WA",
+      "snippet": "What are people saying about heating & air conditioning/hvac services in Port Angeles, WA? This is a review for a heating & air conditioning/hvac business in Port Angeles, WA: \"Great service! Our heater went out and caused us some anxiety due to smokey smell and CO2 detectors going off... called the fire department and they cleared us for safety but identified the heater as the problem. Called ..."
+    },
+    {
+      "title": "Heating, ventilation, and air conditioning - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heating,_ventilation,_and_air_conditioning",
+      "snippet": "The three major functions of heating, ventilation, and air conditioning are intertwined. HVAC systems can provide ventilation and maintain pressure relationships between spaces. The means of air delivery and removal from spaces is known as room air distribution. [1]"
+    },
+    {
+      "title": "What Is HVAC and How Does It Work? - This Old House",
+      "url": "https://www.thisoldhouse.com/heating-cooling/what-is-hvac",
+      "snippet": "Find out what HVAC stands for and how HVAC systems control the temperature, humidity, and ventilation in indoor spaces."
+    },
+    {
+      "title": "What Is HVAC? A Comprehensive Guide | HVAC.com",
+      "url": "https://www.hvac.com/expert-advice/what-is-hvac/",
+      "snippet": "What is HVAC? HVAC stands for heating, ventilation, & air conditioning. It encompasses the equipment used to control the heating & cooling indoors."
+    },
+    {
+      "title": "HVAC System vs. HVAC Unit: Types, Costs & How It Works | Carrier",
+      "url": "https://www.carrier.com/us/en/residential/hvac-resources/types-of-hvac-systems-and-hvac-units/",
+      "snippet": "Discover what an HVAC system is and how it improves home comfort. Explore types of HVAC units, energy efficiency ratings, and expert tips for choosing the right home HVAC system."
+    },
+    {
+      "title": "HVAC | System, Description, & Facts | Britannica",
+      "url": "https://www.britannica.com/technology/HVAC",
+      "snippet": "HVAC, mechanical system used to control the temperature, humidity, and movement of air throughout a building or other indoor space. HVAC systems are used extensively in homes and businesses for comfort as well as safety from extreme weather or the effects of poor air circulation. They are also"
+    },
+    {
+      "title": "What Is HVAC? What Does 'HVAC' Really Stand For? - Bob Vila",
+      "url": "https://www.bobvila.com/articles/what-is-hvac/",
+      "snippet": "What is HVAC, anyway? HVAC—which stands for heating, ventilation, and air conditioning—is a system that regulates both the heating and cooling within a building. Learn all you need to know ..."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
