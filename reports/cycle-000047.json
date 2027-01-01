@@ -1,0 +1,58 @@
+{
+  "cycle": 47,
+  "started_at": "2027-01-01T10:19:56+00:00",
+  "finished_at": "2027-01-01T10:19:56+00:00",
+  "run": {
+    "event": "schedule",
+    "run_id": "53124773838",
+    "run_attempt": "1",
+    "commit_sha": "5ea11f9585609561b0e02db8299e5632c32d94ed"
+  },
+  "query": "site:upwork.com/freelance-jobs/ HVAC contractor job costing spreadsheet",
+  "search_results": [
+    {
+      "title": "What Does HVAC Stand For? | HVAC Meaning Explained - Carrier",
+      "url": "https://www.carrier.com/us/en/residential/hvac-resources/hvac-meaning/",
+      "snippet": "HVAC stands for Heating, Ventilation and Air Conditioning. The term refers to the systems and equipment used to heat, cool and move air through a home. Depending on the equipment installed, an HVAC systems may also help manage ventilation, humidity and filtration."
+    },
+    {
+      "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC IN REDONDO BEACH, CA ... - Yelp",
+      "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Redondo+Beach%2C+CA",
+      "snippet": "This is a review for a heating & air conditioning/hvac business in Redondo Beach, CA: \"A big shout-out to Aloha Air for such a great experience installing my mini-split!"
+    },
+    {
+      "title": "What Is HVAC and How Does It Work? - This Old House",
+      "url": "https://www.thisoldhouse.com/heating-cooling/what-is-hvac",
+      "snippet": "HVAC stands for for heating, ventilation, and air conditioning. It’s used to reference any system that heats or cools indoor air. Your HVAC system— which includes your heating, ventilation, and air conditioning— controls your home’s indoor temperature and humidity."
+    },
+    {
+      "title": "TOP 10 BEST Hvac Services in Redondo Beach, CA - (2026 Guide) - Yelp",
+      "url": "https://www.yelp.com/search?find_desc=hvac&find_loc=Redondo+Beach%2C+CA",
+      "snippet": "What are people saying about heating & air conditioning/hvac services in Redondo Beach, CA? This is a review for a heating & air conditioning/hvac business in Redondo Beach, CA:"
+    },
+    {
+      "title": "HVAC - Angi",
+      "url": "https://www.angi.com/hvac",
+      "snippet": "Discover the factors that go into HVAC repair costs and how you can save money on this crucial home update. HVAC replacement costs depend on a lot of factors, like unit type, size, and labor. See what you can expect to pay for HVAC replacement here."
+    },
+    {
+      "title": "HVAC System vs. HVAC Unit: Types, Costs & How It Works | Carrier",
+      "url": "https://www.carrier.com/us/en/residential/hvac-resources/types-of-hvac-systems-and-hvac-units/",
+      "snippet": "Common residential HVAC configurations include split systems, ductless mini splits, packaged systems and geothermal systems. Homes may also use boilers, furnaces, heat pumps or hybrid combinations depending on the heating and cooling design."
+    },
+    {
+      "title": "The refreshingly different way to replace your HVAC",
+      "url": "https://www.hvac.com/",
+      "snippet": "From start to finish, we make HVAC replacement fast, easy, and worry-free. Quick, confident connections to our network of local, trusted HVAC companies. We connect you with one of our trusted, top-rated HVAC professionals. Reliable advice to help you choose the right system for your home."
+    },
+    {
+      "title": "Heating, ventilation, and air conditioning - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heating,_ventilation,_and_air_conditioning",
+      "snippet": "HVAC systems can provide ventilation and maintain pressure relationships between spaces. The means of air delivery and removal from spaces is known as room air distribution. [1] In modern buildings, the design, installation, and control systems of these functions are integrated into one or more HVAC systems."
+    }
+  ],
+  "decision": null,
+  "model_provider": null,
+  "model_error": "GEMINI_API_KEY is not configured | GROQ_API_KEY is not configured",
+  "status": "research_only_model_unavailable"
+}
